@@ -1,0 +1,21 @@
+*.i
+*.ii
+*.gpu
+*.ptx
+*.cubin
+*.fatbin
+
+__pycache__
+
+# ignore vscode settings
+.vscode/
+
+# ldbc dataset
+dataset/ldbc/
+
+# ignore test etc.
+/test/
+*.test*
+temp.*
+results/
+*.log

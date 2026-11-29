@@ -1,0 +1,4 @@
+sf,skip_first_line
+10,true
+30,true
+100,false
